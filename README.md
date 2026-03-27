@@ -4,11 +4,10 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Bhavishya%20Kumar&fontSize=60&fontColor=fff&animation=twinkling&fontAlignY=35&desc=AI%20Engineer%20%7C%20CS%20Student%20%7C%20Problem%20Solver&descAlignY=55&descSize=18" />
 
 <!-- Typing Animation -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&multiline=true&width=700&height=80&lines=Building+AI+Powered+Solutions+%F0%9F%A4%96;Computer+Science+Engineering+%40+DBS+Global+University+%F0%9F%8E%93;Turning+Ideas+Into+Intelligent+Systems+%F0%9F%9A%80" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=600&height=50&lines=Building+AI+Powered+Solutions+%F0%9F%A4%96;CS+Engineering+%40+DBS+Global+University+%F0%9F%8E%93;Turning+Ideas+Into+Intelligent+Systems+%F0%9F%9A%80" alt="Typing SVG" />
 
 <br/>
 
-<!-- Profile Views & Followers Badges -->
 ![Profile Views](https://komarev.com/ghpvc/?username=bhavishyakumar&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS)
 &nbsp;
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhavishaya-kumar-8a5533373/)
@@ -60,36 +59,78 @@ me.say_hi()
 ### 🤖 AI / ML
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![AI Agents](https://img.shields.io/badge/AI%20Agents-8B5CF6?style=for-the-badge&logo=openai&logoColor=white)
+![Computer Vision](https://img.shields.io/badge/Computer%20Vision-06B6D4?style=for-the-badge&logo=opencv&logoColor=white)
 
 </div>
 
 ---
 
-## 🚀 Featured Project
+## 🚀 Featured AI Project
+
+---
+
+### 🚚 LogisTech — AI-Powered Logistics & Supply Chain Platform
 
 <div align="center">
-<table>
-<tr>
-<td width="100%" valign="top">
 
-### 🚚 LogisTech
-> An AI-powered logistics and supply chain intelligence platform built to optimize operations and delivery workflows.
+<img src="https://img.shields.io/badge/Status-Completed-22C55E?style=for-the-badge"/> &nbsp;
+<img src="https://img.shields.io/badge/Domain-LogisticsTech%20%2F%20AI-F97316?style=for-the-badge&logo=truck&logoColor=white"/> &nbsp;
+<img src="https://img.shields.io/badge/Built%20With-Python%20%7C%20AI%20%7C%20ML-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 
-**Key Features:**
-- 📦 Smart route optimization using AI algorithms
-- 🧠 Predictive analytics for supply chain decisions
-- 📊 Real-time logistics tracking & reporting dashboard
-- ⚙️ Automated workflow management for delivery operations
-
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
-![AI](https://img.shields.io/badge/-Artificial%20Intelligence-A855F7?style=flat)
-![ML](https://img.shields.io/badge/-Machine%20Learning-FF6F00?style=flat)
-![Logistics](https://img.shields.io/badge/-Logistics%20Tech-10B981?style=flat)
-
-</td>
-</tr>
-</table>
 </div>
+
+<br/>
+
+> 🧠 An AI-powered logistics and supply chain intelligence platform built to **optimize operations and delivery workflows** — making complex logistics smarter, faster, and more efficient at scale.
+
+<br/>
+
+<div align="center">
+
+```
+╔══════════════════════════════════════════════════════════════╗
+║              🚚  LogisTech AI Platform                       ║
+╠══════════════╦═══════════════════════╦════════════════════════╣
+║  📦 Routes   ║   🧠 Predictions      ║   📊 Dashboard         ║
+║  Optimized   ║   Supply Chain AI     ║   Real-Time Reports    ║
+╠══════════════╩═══════════════════════╩════════════════════════╣
+║              ⚙️  Automated Workflow Engine                    ║
+╚══════════════════════════════════════════════════════════════╝
+```
+
+</div>
+
+<br/>
+
+#### ✨ Key Features
+
+| Feature | Description |
+|---|---|
+| 📦 Smart Route Optimization | AI algorithms compute the most efficient delivery routes in real-time |
+| 🧠 Predictive Analytics | ML-powered supply chain forecasting for smarter operational decisions |
+| 📊 Live Tracking Dashboard | Real-time logistics tracking with detailed reporting & visual insights |
+| ⚙️ Automated Workflow Engine | Intelligent automation of end-to-end delivery operation management |
+
+<br/>
+
+#### 🔁 How It Works
+
+```
+Input   →  Shipment Data + Route Parameters + Supply Chain Metrics
+Engine  →  AI Route Optimizer + Predictive ML Model + Workflow Automator
+Output  →  Optimized Routes + Forecasts + Live Dashboard + Reports 🚚
+```
+
+<br/>
+
+#### 💡 Impact
+
+```
+✅ Reduced delivery time with AI-optimized routing
+✅ Smarter supply chain decisions via predictive intelligence
+✅ End-to-end visibility with real-time tracking
+✅ Fully automated delivery workflow management
+```
 
 ---
 
@@ -131,7 +172,7 @@ me.say_hi()
 &nbsp;
 [![Gmail](https://img.shields.io/badge/Gmail-Kumarbhavishya384%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Kumarbhavishya384@gmail.com)
 &nbsp;
-[![Phone](https://img.shields.io/badge/Phone-+91%209068188593-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+919068188593)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-+91%209068188593-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+919068188593)
 
 </div>
 
@@ -139,7 +180,6 @@ me.say_hi()
 
 <div align="center">
 
-<!-- Footer Wave -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling"/>
 
 **⭐ If you like my work, consider starring my repositories!**
